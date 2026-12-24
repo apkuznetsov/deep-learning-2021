@@ -1,10 +1,34 @@
+# Служебные файлы IDE и ОС
 .idea/
+.DS_Store
 
-01-dog-breed-classifier/dog-breed-classifier-densenet121.h5
-02-springfield-classifier/springfield-classifier-efficientnet-weights.pth
-03-image-caption-generator/captions-ru-12k-train.pkl
-03-image-caption-generator/captions-ru-12k-val.pkl
-03-image-caption-generator/ru-12k-features-inception.pkl
-03-image-caption-generator/ru-12k-features-vgg16.pkl
-03-image-caption-generator/bleu-0512229-vgg16.h5
-03-image-caption-generator/bleu-0507810-inception.h5
+# Python и Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Секреты и локальное окружение
+.env
+.env.*
+
+# Артефакты моделей, предвычисленные признаки, скачанные данные
+*.h5
+*.pth
+*.pkl
+temp*.csv
+MNIST/
+models/
+features/
+data/
+
+# Исключения: небольшие артефакты, необходимые ноутбукам из репозитория
+!03-image-caption-generator/tokenizer.pkl
+!02-springfield-classifier/label-encoder.pkl
+
+# Служебные скрипты агента (не часть проекта)
+.tools/
+train.csv
+test.csv
+my_submission.csv
+/05-methods/submission.csv
+forest_dataset.csv
+catboost_info/
