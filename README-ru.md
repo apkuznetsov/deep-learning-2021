@@ -1,5 +1,12 @@
 # Нейронные сети глубокого обучения
 
+![lint](https://github.com/apkuznetsov/deep-learning-2021/actions/workflows/lint.yml/badge.svg)
+![weights release](https://img.shields.io/github/v/release/apkuznetsov/deep-learning-2021/gpu-2026-12?label=weights)
+![python 3.10](https://img.shields.io/badge/python-3.10-blue)
+![tensorflow 2.15](https://img.shields.io/badge/tensorflow-2.15-orange)
+![pytorch 2.2](https://img.shields.io/badge/pytorch-2.2-EE4C2C)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+
 🌐 English: [README.md](README.md) · Этот документ — полная версия (воспроизведение, провенанс, политика).
 
 Учебные проекты курса по глубокому обучению (2021): классификация изображений, генерация подписей,
@@ -9,13 +16,13 @@
 
 ### 01. Классификация пород собак
 
-Отчёт: [01-dog-breed-classifier/about.pdf](01-dog-breed-classifier/about.pdf)
+Отчёт: [01-dog-breed-classifier/about-ru.pdf](01-dog-breed-classifier/about-ru.pdf)
 
 ![](01-dog-breed-classifier/about.png)
 
 ### 02. Классификация Спрингфилда
 
-Отчёт: [02-springfield-classifier/about.pdf](02-springfield-classifier/about.pdf) (2026-12;
+Отчёт: [02-springfield-classifier/about-ru.pdf](02-springfield-classifier/about-ru.pdf) (2026-12;
 сгенерирован `scripts/render_springfield_report.py` по исполненному ноутбуку Kaggle-run6).
 Основной артефакт курса — ноутбук `01-springfield-classifier.ipynb`; `submission.csv` —
 итоговый файл предсказаний на тестовом наборе курса. Остальные артефакты — веса и
@@ -25,7 +32,7 @@
 
 ### 03. Порождение подписей к изображениям
 
-Отчёт: [03-image-caption-generator/about.pdf](03-image-caption-generator/about.pdf)
+Отчёт: [03-image-caption-generator/about-ru.pdf](03-image-caption-generator/about-ru.pdf)
 
 ![](03-image-caption-generator/images/readme-1.png)
 ![](03-image-caption-generator/images/readme-2.png)
@@ -35,7 +42,7 @@
 
 ### 04. Прогноз временных рядов
 
-Отчёт: [04-stock-forecasting/about.pdf](04-stock-forecasting/about.pdf)
+Отчёт: [04-stock-forecasting/about-ru.pdf](04-stock-forecasting/about-ru.pdf)
 
 ## Конспекты
 
@@ -65,7 +72,7 @@
 Веса и предвычисленные признаки (`*.h5`, `*.pth`, `*.pkl` — кроме энкодеров из белого списка) не версионируются:
 скрипты ноутбуков читают их из `models/` и `features/`. Опубликованы в GitHub Release
 **[gpu-2026-12](https://github.com/apkuznetsov/deep-learning-2021/releases/tag/gpu-2026-12)**
-(7 ассетов, ~965 МБ; манифест с sha256 и провенансом — `RELEASES.md`).
+(7 ассетов, ~965 МБ; sha256 и провенанс — в описании релиза).
 
 Витринные изображения (about.png, images/readme-*.png) обновлены 24.12.2026 — перерендерены
 из исполненных ноутбуков перепрогона: `python scripts/render_readme_images.py`.

@@ -1,6 +1,10 @@
 # deep-learning-2021
 
 ![lint](https://github.com/apkuznetsov/deep-learning-2021/actions/workflows/lint.yml/badge.svg)
+![weights release](https://img.shields.io/github/v/release/apkuznetsov/deep-learning-2021/gpu-2026-12?label=weights)
+![python 3.10](https://img.shields.io/badge/python-3.10-blue)
+![tensorflow 2.15](https://img.shields.io/badge/tensorflow-2.15-orange)
+![pytorch 2.2](https://img.shields.io/badge/pytorch-2.2-EE4C2C)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 🌐 [Русская версия](README-ru.md) (the full reproduction walkthrough lives there)
@@ -14,10 +18,10 @@ them) with a report.
 
 | Project | Task | Report | Key result (2026 rerun) |
 |---|---|---|---|
-| `01-dog-breed-classifier` | Stanford Dogs, 120 breeds | [about.pdf](01-dog-breed-classifier/about.pdf) | DenseNet121 val_acc **0.8597** |
-| `02-springfield-classifier` | The Simpsons, 42 characters | [about.pdf](02-springfield-classifier/about.pdf) | EfficientNet val_acc **0.9861** (Kaggle GPU) |
-| `03-image-caption-generator` | Flickr30k image captioning (Russian) | [about.pdf](03-image-caption-generator/about.pdf) | BLEU-1 **0.5689** (vgg16-2/model-14) |
-| `04-stock-forecasting` | Bitcoin daily series | [about.pdf](04-stock-forecasting/about.pdf) | baseline + MAE table in the notebook |
+| `01-dog-breed-classifier` | Stanford Dogs, 120 breeds | [about.md](01-dog-breed-classifier/about.md) | DenseNet121 val_acc **0.8597** |
+| `02-springfield-classifier` | The Simpsons, 42 characters | [about.md](02-springfield-classifier/about.md) | EfficientNet val_acc **0.9861** (Kaggle GPU) |
+| `03-image-caption-generator` | Flickr30k image captioning (Russian) | [about.md](03-image-caption-generator/about.md) | BLEU-1 **0.5689** (vgg16-2/model-14) |
+| `04-stock-forecasting` | Bitcoin daily series | [about.md](04-stock-forecasting/about.md) | baseline + MAE table in the notebook |
 | `05-methods`, `06-nets` | method notes | — | verified by headless runs |
 
 This repository is a learning artifact: each notebook documents a method end-to-end
@@ -69,8 +73,8 @@ the exact kernel source and metadata are committed under
 [`02-springfield-classifier/kaggle-run6/`](02-springfield-classifier/kaggle-run6/) and
 can be reproduced with `kaggle kernels push -p 02-springfield-classifier/kaggle-run6`.
 
-Model weights (`.h5`, `.pth`) are not versioned; the full 2026-12 set (7 assets,
-~965 MB, sha256 and provenance in [`RELEASES.md`](RELEASES.md)) is published as
+Model weights (`.h5`, `.pth`) are not versioned; the full 2026-12 set (7 assets, ~965 MB;
+sha256 and provenance in the release notes) is published as
 **[Release gpu-2026-12](https://github.com/apkuznetsov/deep-learning-2021/releases/tag/gpu-2026-12)**.
 
 ## Gallery
@@ -86,7 +90,7 @@ Summary cards from the 2026 reruns, regenerated from the executed notebooks with
 
 ```
 01-dog-breed-classifier/   notebooks 01-creating-model, 02-using-model + report
-02-springfield-classifier/ notebook + label-encoder.pkl + about.pdf + kaggle-run6/ (executed rerun)
+02-springfield-classifier/ notebook + label-encoder.pkl + about.md/about-ru.pdf + kaggle-run6/ (executed rerun)
 03-image-caption-generator/ notebooks 11–14 (historical data prep), 21–24, 31 (pipeline), csv/ (tracked captions)
 04-stock-forecasting/      notebook + report
 05-methods/                batch-norm, CatBoost, fully-connected emulation, k-NN notes

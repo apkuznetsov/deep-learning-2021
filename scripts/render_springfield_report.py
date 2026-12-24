@@ -5,7 +5,7 @@
 исполненного ноутбука run6), (3) сетка предсказаний (embedded PNG из того же
 ноутбука). Источник — только отслеживаемые в git файлы.
 
-Запуск:  python scripts/render_springfield_report.py
+Запуск:  python scripts/render_springfield_report.py   (пишет about-ru.pdf)
 """
 import base64
 import io
@@ -38,7 +38,7 @@ for c in nb["cells"]:
         if m:
             rec.append(tuple(float(x) for x in m.groups()))
 
-with PdfPages(SRC / "about.pdf") as pdf:
+with PdfPages(SRC / "about-ru.pdf") as pdf:
     # 1) титул
     fig = plt.figure(figsize=(8.27, 11.69))
     fig.text(.08, .92, "Классификация персонажей Спрингфилда", fontsize=20, weight="bold")
