@@ -1,0 +1,35 @@
+name: lint
+on:
+  push:
+  pull_request:
+jobs:
+  notebooks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install nbformat
+      - name: Validate all notebooks (nbformat 4.5, unique cell ids)
+        run: |
+          python - <<'PY'
+          import glob, nbformat, sys
+          errs = []
+          for f in sorted(glob.glob('**/*.ipynb', recursive=True)):
+              try:
+                  nb = nbformat.read(f, as_version=4)
+                  nbformat.validate(nb)
+                  ids = [c.get('id') for c in nb.cells]
+                  assert nb.nbformat_minor == 5, 'nbformat_minor != 5'
+                  assert all(ids) and len(ids) == len(set(ids)), 'missing/duplicate cell ids'
+              except Exception as e:
+                  errs.append(f'{f}: {e}')
+          if errs:
+              print('\n'.join(errs)); sys.exit(1)
+          print('all notebooks valid')
+          PY
+      - name: No tracked file matches ignore rules
+        run: |
+          git ls-files -i -c --exclude-standard > /tmp/ignored.txt
+          if [ -s /tmp/ignored.txt ]; then cat /tmp/ignored.txt; exit 1; fi
