@@ -1,0 +1,9 @@
+deep-learning-2021
+Copyright 2021 Andrey Kuznetsov
+
+This product includes course materials created in 2021 (project reports, notebooks).
+
+Third-party datasets (Stanford Dogs, Flickr30k, Kaggle Simpson faces/dataset
+compilations, Bitcoin time series, UCI Covertype) are used per their respective
+licenses and are NOT redistributed in this repository — they are downloaded by the
+scripts documented in the README.
