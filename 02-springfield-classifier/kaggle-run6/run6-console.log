@@ -1,0 +1,678 @@
+/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+kaggle mounts: ['datasets']
+kaggle split: train=24827 test=4432 -> /kaggle/working/dl2021-data
+Collecting efficientnet_pytorch
+  Downloading efficientnet_pytorch-0.7.1.tar.gz (21 kB)
+  Installing build dependencies ... [?25l[?25hdone
+  Getting requirements to build wheel ... [?25l[?25hdone
+  Preparing metadata (pyproject.toml) ... [?25l[?25hdone
+Requirement already satisfied: torch in /usr/local/lib/python3.13/dist-packages (from efficientnet_pytorch) (2.11.0+cu130)
+Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (4.2.4)
+Requirement already satisfied: typing-extensions>=4.10.0 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (4.16.0)
+Requirement already satisfied: setuptools<82 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (81.0.0)
+Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (3.7)
+Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (2025.12.0)
+Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.2)
+Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (13.0.3)
+Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (9.19.0.56)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (0.8.0)
+Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (2.28.9)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (3.4.5)
+Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch->efficientnet_pytorch) (3.6.0)
+Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.1.0.3)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.96)
+Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (12.0.0.61)
+Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (1.15.1.6)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.85)
+Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (12.0.4.66)
+Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (12.6.3.3)
+Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.88)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.88)
+Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch->efficientnet_pytorch) (13.0.85)
+Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings<14,>=13.0.3->torch->efficientnet_pytorch) (1.8.4)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy>=1.13.3->torch->efficientnet_pytorch) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2->torch->efficientnet_pytorch) (3.0.4)
+Building wheels for collected packages: efficientnet_pytorch
+  Building wheel for efficientnet_pytorch (pyproject.toml) ... [?25l[?25hdone
+  Created wheel for efficientnet_pytorch: filename=efficientnet_pytorch-0.7.1-py3-none-any.whl size=16478 sha256=096eefbcc52e918f87db1f8fa47298764867e6b1c383cb3c9b4dcdd6e8072e7e
+  Stored in directory: /root/.cache/pip/wheels/5b/2f/2c/f72934c756bb8333dc80c448b1c97e40665b27b7fd15d6be9f
+Successfully built efficientnet_pytorch
+Installing collected packages: efficientnet_pytorch
+Successfully installed efficientnet_pytorch-0.7.1
+Thu Dec 24 13:04:17 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   42C    P8             10W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |
+| N/A   40C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+42
+abraham_grampa_simpson	619
+agnes_skinner	100
+apu_nahasapeemapetilon	416
+barney_gumble	171
+bart_simpson	1738
+carl_carlson	100
+charles_montgomery_burns	810
+chief_wiggum	670
+cletus_spuckler	181
+comic_book_guy	318
+disco_stu	100
+edna_krabappel	310
+fat_tony	100
+gil	134
+groundskeeper_willie	100
+homer_simpson	2804
+kent_brockman	338
+krusty_the_clown	819
+lenny_leonard	210
+lionel_hutz	198
+lisa_simpson	1616
+maggie_simpson	930
+marge_simpson	1228
+martin_prince	136
+mayor_quimby	355
+milhouse_van_houten	741
+miss_hoover	100
+moe_szyslak	986
+ned_flanders	987
+nelson_muntz	245
+otto_mann	100
+patty_bouvier	100
+principal_skinner	811
+professor_john_frink	100
+rainier_wolfcastle	514
+ralph_wiggum	100
+selma_bouvier	100
+sideshow_bob	595
+sideshow_mel	100
+snake_jailbird	100
+troy_mcclure	100
+waylon_smithers	276
+Downloading: "https://github.com/lukemelas/EfficientNet-PyTorch/releases/download/1.0/efficientnet-b2-8bb594d6.pth" to /root/.cache/torch/hub/checkpoints/efficientnet-b2-8bb594d6.pth
+  0%|          | 0.00/35.1M [00:00<?, ?B/s]
+  0%|          | 0.00/35.1M [00:00<?, ?B/s] 29%|██▉       | 10.1M/35.1M [00:00<00:00, 42.0MB/s]
+ 29%|██▉       | 10.1M/35.1M [00:00<00:00, 42.0MB/s] 57%|█████▋    | 20.1M/35.1M [00:00<00:00, 41.0MB/s]
+ 57%|█████▋    | 20.1M/35.1M [00:00<00:00, 41.0MB/s] 86%|████████▌ | 30.1M/35.1M [00:00<00:00, 40.2MB/s]
+ 86%|████████▌ | 30.1M/35.1M [00:00<00:00, 40.2MB/s]100%|██████████| 35.1M/35.1M [00:00<00:00, 46.5MB/s]
+Loaded pretrained weights for efficientnet-b2
+100%|██████████| 35.1M/35.1M [00:00<00:00, 46.5MB/s]
+
+
+epoch:   0%|          | 0/5 [00:00<?, ?it/s]
+epoch 1:
+
+train loss: 2.360483707980809
+epoch:   0%|          | 0/5 [00:00<?, ?it/s]epoch:  20%|██        | 1/5 [25:32<1:42:10, 1532.63s/it]
+epoch:  20%|██        | 1/5 [25:32<1:42:10, 1532.63s/it]                                                        
+                                                        
+epoch:  20%|██        | 1/5 [25:32<1:42:10, 1532.63s/it]
+val loss: 1.734281190978967
+
+Epoch 002 train_loss: 2.3605     val_loss 1.7343 train_acc 0.4462 val_acc 0.6244
+
+epoch 2:
+
+train loss: 1.388817904570335
+epoch:  20%|██        | 1/5 [25:32<1:42:10, 1532.63s/it]epoch:  40%|████      | 2/5 [30:08<39:40, 793.39s/it]   
+epoch:  40%|████      | 2/5 [30:08<39:40, 793.39s/it]                                                        
+                                                     
+epoch:  40%|████      | 2/5 [30:08<39:40, 793.39s/it]
+val loss: 1.2156375950015557
+
+Epoch 003 train_loss: 1.3888     val_loss 1.2156 train_acc 0.6887 val_acc 0.7294
+
+epoch 3:
+
+train loss: 1.0887000878791118
+epoch:  40%|████      | 2/5 [30:08<39:40, 793.39s/it]epoch:  60%|██████    | 3/5 [34:47<18:36, 558.33s/it]
+epoch:  60%|██████    | 3/5 [34:47<18:36, 558.33s/it]                                                     
+                                                     
+epoch:  60%|██████    | 3/5 [34:47<18:36, 558.33s/it]
+val loss: 1.0143697909947802
+
+Epoch 004 train_loss: 1.0887     val_loss 1.0144 train_acc 0.7415 val_acc 0.7656
+
+epoch 4:
+
+train loss: 0.9684924482487361
+epoch:  60%|██████    | 3/5 [34:47<18:36, 558.33s/it]epoch:  80%|████████  | 4/5 [39:23<07:26, 446.89s/it]
+epoch:  80%|████████  | 4/5 [39:23<07:26, 446.89s/it]                                                     
+                                                     
+epoch:  80%|████████  | 4/5 [39:23<07:26, 446.89s/it]
+val loss: 0.9558282732915552
+
+Epoch 005 train_loss: 0.9685     val_loss 0.9558 train_acc 0.7633 val_acc 0.7769
+
+epoch 5:
+
+train loss: 0.9063694729232491
+epoch:  80%|████████  | 4/5 [39:23<07:26, 446.89s/it]epoch: 100%|██████████| 5/5 [44:00<00:00, 385.68s/it]
+epoch: 100%|██████████| 5/5 [44:00<00:00, 385.68s/it]                                                     
+                                                     
+epoch: 100%|██████████| 5/5 [44:00<00:00, 385.68s/it]
+val loss: 0.9068225135353847
+
+Epoch 006 train_loss: 0.9064     val_loss 0.9068 train_acc 0.7788 val_acc 0.7867
+
+epoch: 100%|██████████| 5/5 [44:00<00:00, 385.68s/it]epoch: 100%|██████████| 5/5 [44:00<00:00, 528.11s/it]
+Training complete in 44m 1s
+Best val loss: 10.000000
+Best epoch: 5
+epoch: 100%|██████████| 5/5 [44:00<00:00, 528.11s/it]
+
+
+epoch:   0%|          | 0/20 [00:00<?, ?it/s]
+epoch 1:
+
+train loss: 0.2957688596568629
+epoch:   0%|          | 0/20 [00:00<?, ?it/s]epoch:   5%|▌         | 1/20 [07:13<2:17:14, 433.41s/it]
+epoch:   5%|▌         | 1/20 [07:13<2:17:14, 433.41s/it]                                                        
+                                                        
+epoch:   5%|▌         | 1/20 [07:13<2:17:14, 433.41s/it]
+val loss: 0.20035489976718915
+
+Epoch 002 train_loss: 0.2958     val_loss 0.2004 train_acc 0.9223 val_acc 0.9472
+
+epoch 2:
+
+train loss: 0.07338673015145755
+epoch:   5%|▌         | 1/20 [07:13<2:17:14, 433.41s/it]epoch:  10%|█         | 2/20 [14:17<2:08:26, 428.14s/it]
+epoch:  10%|█         | 2/20 [14:17<2:08:26, 428.14s/it]                                                        
+                                                        
+epoch:  10%|█         | 2/20 [14:17<2:08:26, 428.14s/it]
+val loss: 0.08559449784764704
+
+Epoch 003 train_loss: 0.0734     val_loss 0.0856 train_acc 0.9804 val_acc 0.9781
+
+epoch 3:
+
+train loss: 0.03581742748407926
+epoch:  10%|█         | 2/20 [14:17<2:08:26, 428.14s/it]epoch:  15%|█▌        | 3/20 [21:17<2:00:15, 424.45s/it]
+epoch:  15%|█▌        | 3/20 [21:17<2:00:15, 424.45s/it]                                                        
+                                                        
+epoch:  15%|█▌        | 3/20 [21:17<2:00:15, 424.45s/it]
+val loss: 0.09439727452300059
+
+Epoch 004 train_loss: 0.0358     val_loss 0.0944 train_acc 0.9908 val_acc 0.9785
+
+epoch 4:
+
+train loss: 0.03384905712928034
+epoch:  15%|█▌        | 3/20 [21:17<2:00:15, 424.45s/it]epoch:  20%|██        | 4/20 [28:17<1:52:42, 422.67s/it]
+epoch:  20%|██        | 4/20 [28:17<1:52:42, 422.67s/it]                                                        
+                                                        
+epoch:  20%|██        | 4/20 [28:17<1:52:42, 422.67s/it]
+val loss: 0.1081104307691144
+
+Epoch 005 train_loss: 0.0338     val_loss 0.1081 train_acc 0.9911 val_acc 0.9756
+
+epoch 5:
+
+train loss: 0.015128158362704982
+epoch:  20%|██        | 4/20 [28:17<1:52:42, 422.67s/it]epoch:  25%|██▌       | 5/20 [35:15<1:45:11, 420.77s/it]
+epoch:  25%|██▌       | 5/20 [35:15<1:45:11, 420.77s/it]                                                        
+                                                        
+epoch:  25%|██▌       | 5/20 [35:15<1:45:11, 420.77s/it]
+val loss: 0.09254615007616745
+
+Epoch 006 train_loss: 0.0151     val_loss 0.0925 train_acc 0.9961 val_acc 0.9795
+
+epoch 6:
+
+train loss: 0.00864221402395694
+epoch:  25%|██▌       | 5/20 [35:15<1:45:11, 420.77s/it]epoch:  30%|███       | 6/20 [42:12<1:37:54, 419.62s/it]
+epoch:  30%|███       | 6/20 [42:12<1:37:54, 419.62s/it]                                                        
+                                                        
+epoch:  30%|███       | 6/20 [42:12<1:37:54, 419.62s/it]
+val loss: 0.0975259611108622
+
+Epoch 007 train_loss: 0.0086     val_loss 0.0975 train_acc 0.9972 val_acc 0.9801
+
+epoch 7:
+
+train loss: 0.005446409724313953
+epoch:  30%|███       | 6/20 [42:12<1:37:54, 419.62s/it]epoch:  35%|███▌      | 7/20 [49:11<1:30:53, 419.48s/it]
+epoch:  35%|███▌      | 7/20 [49:11<1:30:53, 419.48s/it]                                                        
+                                                        
+epoch:  35%|███▌      | 7/20 [49:11<1:30:53, 419.48s/it]
+val loss: 0.09514909076191644
+
+Epoch 008 train_loss: 0.0054     val_loss 0.0951 train_acc 0.9987 val_acc 0.9827
+
+epoch 8:
+
+train loss: 0.0051404359882097905
+epoch:  35%|███▌      | 7/20 [49:11<1:30:53, 419.48s/it]epoch:  40%|████      | 8/20 [56:13<1:24:00, 420.02s/it]
+epoch:  40%|████      | 8/20 [56:13<1:24:00, 420.02s/it]                                                        
+                                                        
+epoch:  40%|████      | 8/20 [56:13<1:24:00, 420.02s/it]
+val loss: 0.0942020879529385
+
+Epoch 009 train_loss: 0.0051     val_loss 0.0942 train_acc 0.9982 val_acc 0.9825
+
+epoch 9:
+
+train loss: 0.003643484275886138
+epoch:  40%|████      | 8/20 [56:13<1:24:00, 420.02s/it]epoch:  45%|████▌     | 9/20 [1:03:21<1:17:30, 422.74s/it]
+epoch:  45%|████▌     | 9/20 [1:03:21<1:17:30, 422.74s/it]                                                          
+                                                          
+epoch:  45%|████▌     | 9/20 [1:03:21<1:17:30, 422.74s/it]
+val loss: 0.08427756935396599
+
+Epoch 010 train_loss: 0.0036     val_loss 0.0843 train_acc 0.9989 val_acc 0.9835
+
+epoch 10:
+
+train loss: 0.003187531137281241
+epoch:  45%|████▌     | 9/20 [1:03:21<1:17:30, 422.74s/it]epoch:  50%|█████     | 10/20 [1:10:22<1:10:21, 422.19s/it]
+epoch:  50%|█████     | 10/20 [1:10:22<1:10:21, 422.19s/it]                                                           
+                                                           
+epoch:  50%|█████     | 10/20 [1:10:22<1:10:21, 422.19s/it]
+val loss: 0.0843387173812214
+
+Epoch 011 train_loss: 0.0032     val_loss 0.0843 train_acc 0.9988 val_acc 0.9843
+
+epoch 11:
+
+train loss: 0.001868057470749223
+epoch:  50%|█████     | 10/20 [1:10:22<1:10:21, 422.19s/it]epoch:  55%|█████▌    | 11/20 [1:17:22<1:03:14, 421.60s/it]
+epoch:  55%|█████▌    | 11/20 [1:17:22<1:03:14, 421.60s/it]                                                           
+                                                           
+epoch:  55%|█████▌    | 11/20 [1:17:22<1:03:14, 421.60s/it]
+val loss: 0.08921929476324042
+
+Epoch 012 train_loss: 0.0019     val_loss 0.0892 train_acc 0.9993 val_acc 0.9839
+
+epoch 12:
+
+train loss: 0.0009225251572645666
+epoch:  55%|█████▌    | 11/20 [1:17:22<1:03:14, 421.60s/it]epoch:  60%|██████    | 12/20 [1:24:22<56:08, 421.11s/it]  
+epoch:  60%|██████    | 12/20 [1:24:22<56:08, 421.11s/it]                                                           
+                                                         
+epoch:  60%|██████    | 12/20 [1:24:22<56:08, 421.11s/it]
+val loss: 0.08911016823001251
+
+Epoch 013 train_loss: 0.0009     val_loss 0.0891 train_acc 0.9997 val_acc 0.9851
+
+epoch 13:
+
+train loss: 0.0012202052579328199
+epoch:  60%|██████    | 12/20 [1:24:22<56:08, 421.11s/it]epoch:  65%|██████▌   | 13/20 [1:31:22<49:04, 420.71s/it]
+epoch:  65%|██████▌   | 13/20 [1:31:22<49:04, 420.71s/it]                                                         
+                                                         
+epoch:  65%|██████▌   | 13/20 [1:31:22<49:04, 420.71s/it]
+val loss: 0.09650862935455273
+
+Epoch 014 train_loss: 0.0012     val_loss 0.0965 train_acc 0.9996 val_acc 0.9839
+
+epoch 14:
+
+train loss: 0.000891974336122068
+epoch:  65%|██████▌   | 13/20 [1:31:22<49:04, 420.71s/it]epoch:  70%|███████   | 14/20 [1:38:22<42:02, 420.35s/it]
+epoch:  70%|███████   | 14/20 [1:38:22<42:02, 420.35s/it]                                                         
+                                                         
+epoch:  70%|███████   | 14/20 [1:38:22<42:02, 420.35s/it]
+val loss: 0.09509111392511242
+
+Epoch 015 train_loss: 0.0009     val_loss 0.0951 train_acc 0.9998 val_acc 0.9851
+
+epoch 15:
+
+train loss: 0.000919065533485003
+epoch:  70%|███████   | 14/20 [1:38:22<42:02, 420.35s/it]epoch:  75%|███████▌  | 15/20 [1:45:21<35:00, 420.12s/it]
+epoch:  75%|███████▌  | 15/20 [1:45:21<35:00, 420.12s/it]                                                         
+                                                         
+epoch:  75%|███████▌  | 15/20 [1:45:21<35:00, 420.12s/it]
+val loss: 0.0929468898911414
+
+Epoch 016 train_loss: 0.0009     val_loss 0.0929 train_acc 0.9996 val_acc 0.9859
+
+epoch 16:
+
+train loss: 0.00047709372095694204
+epoch:  75%|███████▌  | 15/20 [1:45:21<35:00, 420.12s/it]epoch:  80%|████████  | 16/20 [1:52:20<27:59, 419.76s/it]
+epoch:  80%|████████  | 16/20 [1:52:20<27:59, 419.76s/it]                                                         
+                                                         
+epoch:  80%|████████  | 16/20 [1:52:20<27:59, 419.76s/it]
+val loss: 0.09512687112608645
+
+Epoch 017 train_loss: 0.0005     val_loss 0.0951 train_acc 0.9999 val_acc 0.9857
+
+epoch 17:
+
+train loss: 0.000515638914124767
+epoch:  80%|████████  | 16/20 [1:52:20<27:59, 419.76s/it]epoch:  85%|████████▌ | 17/20 [1:59:18<20:57, 419.09s/it]
+epoch:  85%|████████▌ | 17/20 [1:59:18<20:57, 419.09s/it]                                                         
+                                                         
+epoch:  85%|████████▌ | 17/20 [1:59:18<20:57, 419.09s/it]
+val loss: 0.09484488746135511
+
+Epoch 018 train_loss: 0.0005     val_loss 0.0948 train_acc 0.9999 val_acc 0.9853
+
+epoch 18:
+
+train loss: 0.0006184747948028909
+epoch:  85%|████████▌ | 17/20 [1:59:18<20:57, 419.09s/it]epoch:  90%|█████████ | 18/20 [2:06:16<13:57, 418.73s/it]
+epoch:  90%|█████████ | 18/20 [2:06:16<13:57, 418.73s/it]                                                         
+                                                         
+epoch:  90%|█████████ | 18/20 [2:06:16<13:57, 418.73s/it]
+val loss: 0.09356994071694634
+
+Epoch 019 train_loss: 0.0006     val_loss 0.0936 train_acc 0.9998 val_acc 0.9861
+
+epoch 19:
+
+train loss: 0.0005968485925177571
+epoch:  90%|█████████ | 18/20 [2:06:16<13:57, 418.73s/it]epoch:  95%|█████████▌| 19/20 [2:13:17<06:59, 419.39s/it]
+epoch:  95%|█████████▌| 19/20 [2:13:17<06:59, 419.39s/it]                                                         
+                                                         
+epoch:  95%|█████████▌| 19/20 [2:13:17<06:59, 419.39s/it]
+val loss: 0.09531740435213837
+
+Epoch 020 train_loss: 0.0006     val_loss 0.0953 train_acc 0.9998 val_acc 0.9855
+
+epoch 20:
+
+train loss: 0.0002984244812377278
+epoch:  95%|█████████▌| 19/20 [2:13:17<06:59, 419.39s/it]epoch: 100%|██████████| 20/20 [2:20:19<00:00, 420.40s/it]
+epoch: 100%|██████████| 20/20 [2:20:19<00:00, 420.40s/it]                                                         
+                                                         
+epoch: 100%|██████████| 20/20 [2:20:19<00:00, 420.40s/it]
+val loss: 0.09565887388775014
+
+Epoch 021 train_loss: 0.0003     val_loss 0.0957 train_acc 0.9999 val_acc 0.9861
+
+epoch: 100%|██████████| 20/20 [2:20:19<00:00, 420.40s/it]epoch: 100%|██████████| 20/20 [2:20:20<00:00, 421.01s/it]
+Training complete in 140m 20s
+Best val loss: 10.000000
+Best epoch: 20
+epoch: 100%|██████████| 20/20 [2:20:20<00:00, 421.01s/it]
+
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+
+findfont: Generic family 'fantasy' not found because none of the following families were found: Chicago, Charcoal, Impact, Western, xkcd script, fantasy
+(4432, 2)
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 1787399 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+Traceback (most recent call last):
+  File "/usr/local/bin/jupyter-nbconvert", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/traitlets/config/application.py", line 1080, in launch_instance
+    app.start()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py", line 369, in start
+    self.convert_notebooks()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py", line 541, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py", line 506, in convert_single_notebook
+    output, resources = self.export_single_notebook(notebook_filename, resources, input_buffer=input_buffer)
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/nbconvertapp.py", line 435, in export_single_notebook
+    output, resources = self.exporter.from_filename(notebook_filename, resources=resources)
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/exporters/exporter.py", line 190, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/exporters/exporter.py", line 208, in from_file
+    return self.from_notebook_node(nbformat.read(file_stream, as_version=4), resources=resources, **kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/exporters/html.py", line 211, in from_notebook_node
+    return super().from_notebook_node(nb, resources, **kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/exporters/templateexporter.py", line 391, in from_notebook_node
+    output = self.template.render(nb=nb_copy, resources=resources)
+  File "/usr/local/lib/python3.13/dist-packages/jinja2/environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/dist-packages/jinja2/environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "/opt/kaggle/nbconvert-extensions.tpl", line 7, in top-level template code
+    {% extends 'classic/index.html.j2'%}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/index.html.j2", line 3, in top-level template code
+    {% from 'jupyter_widgets.html.j2' import jupyter_widgets %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 2, in top-level template code
+    {% from 'celltags.j2' import celltags %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/base/display_priority.j2", line 1, in top-level template code
+    {%- extends 'base/null.j2' -%}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 26, in top-level template code
+    {%- block body -%}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 29, in block 'body'
+    {%- block body_loop -%}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 31, in block 'body_loop'
+    {%- block any_cell scoped -%}
+    ^^^^^^^^^^^^^
+  File "/opt/kaggle/nbconvert-extensions.tpl", line 10, in block 'any_cell'
+    {{ super() }}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 34, in block 'any_cell'
+    {%- block codecell scoped -%}
+    ^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 6, in block 'codecell'
+    {{ super() }}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 44, in block 'codecell'
+    {%- block output_group -%}
+    
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 19, in block 'output_group'
+    {{ super() }}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 48, in block 'output_group'
+    {%- block outputs scoped -%}
+    
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 50, in block 'outputs'
+    {%- block output scoped -%}
+    
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 73, in block 'output'
+    {{ super() }}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/null.j2", line 52, in block 'output'
+    {%- block execute_result scoped -%}{%- endblock execute_result -%}
+    
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 96, in block 'execute_result'
+    {% block data_priority scoped %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/share/jupyter/nbconvert/templates/classic/base.html.j2", line 97, in block 'data_priority'
+    {{ super() }}
+  File "/usr/local/share/jupyter/nbconvert/templates/base/display_priority.j2", line 7, in block 'data_priority'
+    {%- for type in output.data | filter_data_type -%}
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/nbconvert/filters/widgetsdatatypefilter.py", line 56, in __call__
+    metadata['widgets'][WIDGET_STATE_MIMETYPE]['state'] if
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyError: 'state'
