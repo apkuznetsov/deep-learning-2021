@@ -1,0 +1,24 @@
+[{"stream_name":"stderr","time":10.312455485,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.312574019,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.312580634,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.312584622,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.104006166,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.104044152,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.104049992,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.104054402,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.943656476,"data":"kaggle setup: /tmp/c14 /kaggle/input/datasets/eeshawn/flickr30k/flickr30k_images\n"}
+,{"stream_name":"stdout","time":17.37949288,"data":"(59020, 3)\n"}
+,{"stream_name":"stdout","time":17.379533112,"data":"(59020, 3)\n"}
+,{"stream_name":"stdout","time":24.068304965,"data":"(11804,)\n"}
+,{"stream_name":"stdout","time":24.068343442,"data":"(59020, 3)\n"}
+,{"stream_name":"stdout","time":824.863667334,"data":"скопировано изображений ... 11804\n"}
+,{"stream_name":"stdout","time":829.470725089,"data":"zip MB: 1520 files: 11804\n"}
+,{"stream_name":"stderr","time":833.060595996,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":833.060660366,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":833.266194239,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":833.266219301,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":834.195963667,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":834.304524531,"data":"[NbConvertApp] Writing 40323 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":837.434571014,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":838.110556236,"data":"[NbConvertApp] Writing 326103 bytes to __results__.html\n"}
+]

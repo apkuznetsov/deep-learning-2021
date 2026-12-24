@@ -1,0 +1,16 @@
+{
+  "id": "apkuznetsov/dl2021-caption-run1-14",
+  "title": "dl2021 caption run1 14",
+  "code_file": "dl2021-caption-run1-14.ipynb",
+  "kernel_type": "notebook",
+  "language": "python",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "eeshawn/flickr30k"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

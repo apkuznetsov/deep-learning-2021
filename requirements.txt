@@ -1,0 +1,19 @@
+# Python 3.10 (macOS arm64 / Apple Silicon)
+# tensorflow-metal НЕ здесь: проект Apple закрыт, плагин ставится отдельно
+# подобранной версией (кандидаты 1.1/1.2) — см. scripts/smoke.sh и README.
+tensorflow==2.15.*
+torch==2.2.*
+torchvision==0.17.*
+efficientnet_pytorch==0.7.1
+catboost
+nltk
+scikit-learn
+scipy
+scikit-image
+pandas
+numpy<2
+matplotlib
+Pillow
+requests
+tqdm
+jupyter

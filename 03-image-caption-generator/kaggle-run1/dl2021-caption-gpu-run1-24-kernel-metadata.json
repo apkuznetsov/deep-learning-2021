@@ -1,0 +1,16 @@
+{
+  "id": "apkuznetsov/dl2021-caption-gpu-run1-24",
+  "title": "dl2021 caption gpu run1 24",
+  "code_file": "dl2021-caption-gpu-run1-24.ipynb",
+  "kernel_type": "notebook",
+  "language": "python",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [
+    "apkuznetsov/dl2021-caption-gpu-run1-21"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}
