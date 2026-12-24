@@ -1,7 +1,7 @@
 # Нейронные сети глубокого обучения
 
 ![lint](https://github.com/apkuznetsov/deep-learning-2021/actions/workflows/lint.yml/badge.svg)
-![weights release](https://img.shields.io/github/v/release/apkuznetsov/deep-learning-2021/gpu-2026-12?label=weights)
+![weights release](https://img.shields.io/github/v/release/apkuznetsov/deep-learning-2021?label=weights)
 ![python 3.10](https://img.shields.io/badge/python-3.10-blue)
 ![tensorflow 2.15](https://img.shields.io/badge/tensorflow-2.15-orange)
 ![pytorch 2.2](https://img.shields.io/badge/pytorch-2.2-EE4C2C)
